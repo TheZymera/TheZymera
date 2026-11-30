@@ -1,6 +1,8 @@
 # Hi there, I'm Vyacheslav Konnikov 👋
 
 Software Engineer & Applied Machine Learning builder with a competitive programming foundation. Focused on high-performance back-end systems, predictive data pipelines, and spatial compute tools.
+Global supply food executive
+@garvard
 
 ---
 
